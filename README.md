@@ -4,7 +4,7 @@
 <br />
 <div align="center">
   <a href="https://movies.ch3n.cc">
-    <img src="https://raw.githubusercontent.com/RedNotSus/gms-movies/refs/heads/main/img/logo.png" alt="Logo">
+    <img src="https://raw.githubusercontent.com/jiayangc1/gms-movies/refs/heads/main/img/logo.png" alt="Logo">
   </a>
 
 <h3 align="center">GMS Movies</h3>
@@ -15,9 +15,9 @@
     <br />
     <a href="https://movies.ch3n.cc">View Demo</a>
     ·
-    <a href="https://github.com/RedNotSus/gms-movies/issues">Report Bug</a>
+    <a href="https://github.com/jiayangc1/gms-movies/issues">Report Bug</a>
     ·
-    <a href="https://github.com/RedNotSus/gms-movies/issues">Request Feature</a>
+    <a href="https://github.com/jiayangc1/gms-movies/issues">Request Feature</a>
   </p>
 </div>
 
@@ -73,7 +73,7 @@ To get a local copy up and running follow these simple example steps.
 
 1. Clone the repo
    ```sh
-   git clone https://github.com/RedNotSus/gms-movies.git
+   git clone https://github.com/jiayangc1/gms-movies.git
    ```
 2. Open index.html
    ```sh
@@ -123,8 +123,8 @@ Don't forget to give the project a star! Thanks again!
 
 ### Top contributors:
 
-<a href="https://github.com/rednotsus/gms-movies/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=rednotsus/gms-movies" alt="contrib.rocks image" />
+<a href="https://github.com/jiayangc1/gms-movies/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=jiayangc1/gms-movies" alt="contrib.rocks image" />
 </a>
 
 <!-- LICENSE -->
