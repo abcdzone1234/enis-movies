@@ -3,8 +3,8 @@
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  <a href="https://movies.ch3n.cc">
-    <img src="https://raw.githubusercontent.com/jiayangc1/gms-movies/refs/heads/main/img/logo.png" alt="Logo">
+  <a href="https://abcdzone1234.github.io/enis-movies/">
+    <img src="img/logo.png" alt="Logo">
   </a>
 
 <h3 align="center">GMS Movies</h3>
@@ -13,11 +13,11 @@
     The Fastest, Cleanest way to watch your favorite movies and tv shows for free!
     <br />
     <br />
-    <a href="https://movies.ch3n.cc">View Demo</a>
+    <a href="https://abcdzone1234.github.io/enis-movies/">View Demo</a>
     ·
-    <a href="https://github.com/jiayangc1/gms-movies/issues">Report Bug</a>
+    <a href="https://github.com/abcdzone1234/enis-movies/issues">Report Bug</a>
     ·
-    <a href="https://github.com/jiayangc1/gms-movies/issues">Request Feature</a>
+    <a href="https://github.com/abcdzone1234/enis-movies/issues">Request Feature</a>
   </p>
 </div>
 
@@ -73,12 +73,14 @@ To get a local copy up and running follow these simple example steps.
 
 1. Clone the repo
    ```sh
-   git clone https://github.com/jiayangc1/gms-movies.git
+   git clone https://github.com/abcdzone1234/enis-movies.git
+   cd enis-movies
    ```
-2. Open index.html
+2. Start a local web server
    ```sh
-   npm install
+   python -m http.server 8000
    ```
+3. Open `http://localhost:8000` in your browser.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -100,7 +102,7 @@ To get a local copy up and running follow these simple example steps.
 - [ ] Accounts
   - [ ] Progress
 
-See the [open issues](https://github.com/github_username/repo_name/issues) for a full list of proposed features (and known issues).
+See the [open issues](https://github.com/abcdzone1234/enis-movies/issues) for a full list of proposed features (and known issues).
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -123,8 +125,8 @@ Don't forget to give the project a star! Thanks again!
 
 ### Top contributors:
 
-<a href="https://github.com/jiayangc1/gms-movies/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=jiayangc1/gms-movies" alt="contrib.rocks image" />
+<a href="https://github.com/abcdzone1234/enis-movies/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=abcdzone1234/enis-movies" alt="contrib.rocks image" />
 </a>
 
 <!-- LICENSE -->

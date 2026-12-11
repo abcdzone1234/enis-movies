@@ -1,7 +1,7 @@
 async function getTVShowData() {
   const ID = new URLSearchParams(window.location.search).get("id");
   if (!ID) {
-    window.location.href = "/";
+    window.location.href = new URL("index.html", document.baseURI).href;
     return;
   }
   const season = new URLSearchParams(window.location.search).get("s");
@@ -10,7 +10,10 @@ async function getTVShowData() {
     const iframe = document.getElementById("iframe");
     iframe.src = `https://vidlink.pro/tv/${ID}/${season}/${episode}?nextbutton=true&autoplay=false`;
   } else {
-    location.href = `tv?id=${ID}&s=1&e=1`;
+    location.href = new URL(
+      `tv.html?id=${ID}&s=1&e=1`,
+      document.baseURI
+    ).href;
   }
 
   const url = `https://api.themoviedb.org/3/tv/${ID}?api_key=9a2954cb0084e80efa20b3729db69067&language=en-US`;
@@ -70,7 +73,10 @@ function displayEpisodes(episodes, tmdbId, seasonNumber, currentEpisode) {
     episodeItem.textContent = `Episode ${episode.episode_number}: ${episode.name}`;
 
     episodeItem.addEventListener("click", () => {
-      location.href = `tv?id=${tmdbId}&s=${seasonNumber}&e=${episode.episode_number}`;
+      location.href = new URL(
+        `tv.html?id=${tmdbId}&s=${seasonNumber}&e=${episode.episode_number}`,
+        document.baseURI
+      ).href;
     });
 
     if (episode.episode_number == currentEpisode) {

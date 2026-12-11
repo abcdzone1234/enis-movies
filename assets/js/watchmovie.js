@@ -1,7 +1,7 @@
 async function getMovie() {
   const ID = new URLSearchParams(window.location.search).get("id");
   if (!ID) {
-    window.location.href = "/";
+    window.location.href = new URL("index.html", document.baseURI).href;
     return;
   }
 

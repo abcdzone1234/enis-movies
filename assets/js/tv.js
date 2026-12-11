@@ -19,7 +19,7 @@ async function displayMovies(page) {
     let year = movie.release_date ? movie.release_date.slice(0, 4) : "N/A";
     year = movie.first_air_date ? movie.first_air_date.slice(0, 4) : "N/A";
     gameHtml = `<div class="card" style="padding-top: 5px">
-              <a href='watch/tv?id=${movie.id}'"> 
+              <a href="watch/tv.html?id=${movie.id}">
               <div class="rating">★ ${rating}</div>
               <div class="year">${year}</div>
                 <div class="image-container">

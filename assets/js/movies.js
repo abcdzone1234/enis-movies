@@ -21,7 +21,7 @@ async function displayMovies(page) {
     gameHtml = `<div class="card" style="padding-top: 5px">
         <div class="rating">★ ${rating}</div>
         <div class="year">${year}</div>
-        <a href="watch/movie?id=${movie.id}"> 
+        <a href="watch/movie.html?id=${movie.id}">
           <div class="image-container">
             <img loading="eager" src="${poster}" style="border-radius: 25px">
             <div class="play-button"></div>
